@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANGIT RUNTUH — a floating voxel sandbox</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<canvas id="scene" aria-label="LANGIT RUNTUH: first-person voxel islands you can break and build on"></canvas>
+
+<div id="hud" hidden>
+  <div id="goal-line" class="panel-chip">Goal: place 25 blocks · 0/25</div>
+  <div id="crosshair" aria-hidden="true"></div>
+  <div id="bottom-hud">
+    <div id="block-line" class="panel-chip">Holding Grass</div>
+    <div id="hotbar" role="toolbar" aria-label="Block hotbar"></div>
+  </div>
+  <div id="toast" role="status"></div>
+</div>
+
+<div id="title-screen" class="overlay">
+  <div class="panel title-panel">
+    <p class="eyebrow">A floating voxel sandbox</p>
+    <h1>LANGIT<br>RUNTUH</h1>
+    <p class="tagline">Islands drift in a broken sky. Tear them apart, stack them back, and lay a walkway toward the far rocks.</p>
+    <button id="play-button" class="primary">Play</button>
+    <ul class="controls">
+      <li><span>W A S D</span> move</li>
+      <li><span>Mouse</span> look</li>
+      <li><span>Space</span> jump</li>
+      <li><span>Left click</span> break block</li>
+      <li><span>Right click</span> place block</li>
+      <li><span>1 – 5</span> pick block</li>
+    </ul>
+    <p class="footnote">The goal: place 25 blocks. There is nothing under you but sky.</p>
+  </div>
+</div>
+
+<div id="pause-screen" class="overlay" hidden>
+  <div class="panel small-panel">
+    <h2>Paused</h2>
+    <p>The islands will wait.</p>
+    <button id="resume-button" class="primary">Resume</button>
+    <p class="footnote">Press Esc to release the mouse.</p>
+  </div>
+</div>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
